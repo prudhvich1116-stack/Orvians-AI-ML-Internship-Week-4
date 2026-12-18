@@ -1,0 +1,20 @@
+WEEK 4 - FINAL MODEL INVESTIGATION
+=======================================================
+
+Original records: 2500000
+Paid invoices: 1700035
+Overdue invoices: 249714
+Paid after due date: 0
+
+Target distribution:
+paid_late_flag
+0.0    1700035
+NaN     799965
+
+MODEL COMPARISON:
+                           Model  Accuracy  Precision   Recall       F1  ROC_AUC   PR_AUC  Probability_Mean  Probability_Std  Probability_Min  Probability_Max
+logistic_regression_model.joblib  0.471871   0.128863 0.540739 0.208127 0.501200 0.128746          0.500280         0.004766         0.476709         0.527926
+      random_forest_model.joblib  0.695287   0.127226 0.234486 0.164953 0.499127 0.127996          0.492454         0.011869         0.175017         0.541567
+            xgboost_model.joblib  0.871650   0.000000 0.000000 0.000000 0.500241 0.128792          0.128010         0.002988         0.093404         0.177932
+
+Conclusion: Current dataset target requires correction before reliable late-payment prediction.

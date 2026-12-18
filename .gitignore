@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.joblib
+*.pkl
+*.log
+.env
+
+# Large datasets - keep locally
+train_invoices_processed.csv
+test_invoices_processed.csv
+week4_classification_dataset.csv
+week4_train.csv
+week4_test.csv
